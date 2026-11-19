@@ -162,7 +162,66 @@ static int rkisp1_subdev_notifier_complete(struct v4l2_async_notifier *notifier)
 {
 	struct rkisp1_device *rkisp1 =
 		container_of(notifier, struct rkisp1_device, notifier);
+	struct v4l2_subdev *sensor;
+	struct v4l2_subdev_format fmt = {
+		.which = V4L2_SUBDEV_FORMAT_ACTIVE,
+	};
+	struct v4l2_mbus_framefmt sensor_fmt;
+	unsigned int i;
+	int ret;
 
+	/*
+	 * The rkisp1 driver does not propagate the sensor output format through
+	 * the pipeline when the notifier completes. Every subdevice keeps its
+	 * default 800x600 format while the sensor keeps its own default mode
+	 * (e.g. 2592x1944 SBGGR10), which makes media link validation fail with
+	 * -EPIPE when the capture pipeline is started. Synchronize the format
+	 * of the CSI receiver, ISP and resizers with the sensor source format
+	 * so that the whole pipeline stays consistent.
+	 */
+	sensor = list_first_entry_or_null(&notifier->done,
+					  struct v4l2_subdev, async_list);
+	if (!sensor)
+		goto done;
+
+	/* Read the sensor source pad format. */
+	fmt.pad = 0;
+	ret = v4l2_subdev_call(sensor, pad, get_fmt, NULL, &fmt);
+	if (ret) {
+		dev_warn(rkisp1->dev, "failed to get sensor format: %d\n",
+			 ret);
+		goto done;
+	}
+	sensor_fmt = fmt.format;
+
+	/* Propagate the sensor format to the CSI receiver sink pad. */
+	fmt.pad = RKISP1_CSI_PAD_SINK;
+	fmt.format = sensor_fmt;
+	v4l2_subdev_call(&rkisp1->csi.sd, pad, set_fmt, NULL, &fmt);
+
+	/*
+	 * Propagate the sensor format to the ISP sink video pad. The ISP will
+	 * convert the Bayer input to YUYV on its source pad.
+	 */
+	fmt.pad = RKISP1_ISP_PAD_SINK_VIDEO;
+	fmt.format = sensor_fmt;
+	v4l2_subdev_call(&rkisp1->isp.sd, pad, set_fmt, NULL, &fmt);
+
+	/* Read back the ISP source format and propagate it to the resizers. */
+	fmt.pad = RKISP1_ISP_PAD_SOURCE_VIDEO;
+	ret = v4l2_subdev_call(&rkisp1->isp.sd, pad, get_fmt, NULL, &fmt);
+	if (ret)
+		goto done;
+	sensor_fmt = fmt.format;
+
+	for (i = 0; i < ARRAY_SIZE(rkisp1->resizer_devs); i++) {
+		fmt.pad = RKISP1_RSZ_PAD_SINK;
+		fmt.format = sensor_fmt;
+		v4l2_subdev_call(&rkisp1->resizer_devs[i].sd, pad, set_fmt,
+				 NULL, &fmt);
+	}
+
+done:
 	return v4l2_device_register_subdev_nodes(&rkisp1->v4l2_dev);
 }
 

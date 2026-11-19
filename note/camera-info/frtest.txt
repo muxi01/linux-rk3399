@@ -1,0 +1,255 @@
+hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.028   331  1742 I CameraService: CameraService::connect call (PID -1 "com.DeviceTest", camera ID 0) for HAL version default and Camera API version 1
+12-08 08:03:04.030   331  1742 D CameraHal: camera_get_number_of_cameras(1231): camera_get_number_of_cameras(1231): Current board have 1 cameras attached.
+12-08 08:03:04.030   331  1742 D CameraHal: camera_get_number_of_cameras(1234): meida_profiles_xml_control time (169)us
+12-08 08:03:04.030   331  1742 D CameraHal: camera_get_camera_info(1444): camera_get_camera_info(1444): camera_0 facing(0), orientation(270)
+12-08 08:03:04.031   327   895 I MediaPlayerService: processName cmdline:/proc/331/cmdline
+12-08 08:03:04.031   327   895 E MediaPlayerService: Obtain calling ProcessName failed
+12-08 08:03:04.044   240   278 E BufferQueueProducer: [com.DeviceTest/com.DeviceTest.CameraBackTestActivity] connect: already connected (cur=1 req=1)
+12-08 08:03:04.044  1929  1946 D mali_winsys: EGLint new_window_surface(egl_winsys_display*, void*, EGLSurface, EGLConfig, egl_winsys_surface**, egl_color_buffer_format*, EGLBoolean) returns 0x3000
+12-08 08:03:04.048   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.083   327  2030 D NuPlayerDriver: notifyListener_l(0xf1c2ac60), (1, 0, 0), loop setting(0, 0)
+12-08 08:03:04.085   327  1345 I MediaPlayerService: processName cmdline:/proc/331/cmdline
+12-08 08:03:04.085   327  1345 E MediaPlayerService: Obtain calling ProcessName failed
+12-08 08:03:04.099   327  2032 D NuPlayerDriver: notifyListener_l(0xf1c2b020), (1, 0, 0), loop setting(0, 0)
+12-08 08:03:04.100   327  1345 I MediaPlayerService: processName cmdline:/proc/331/cmdline
+12-08 08:03:04.100   327  1345 E MediaPlayerService: Obtain calling ProcessName failed
+12-08 08:03:04.120   327  2034 D NuPlayerDriver: notifyListener_l(0xf1c2aae0), (1, 0, 0), loop setting(0, 0)
+12-08 08:03:04.125   331  1742 I CameraFlashlight: Opening camera 0
+12-08 08:03:04.125   331  1742 D CameraHal: camera_get_camera_info(1444): camera_get_camera_info(1444): camera_0 facing(0), orientation(270)
+12-08 08:03:04.125   331  1742 I CameraHal: camera_device_open(570): camera_device open
+12-08 08:03:04.125   331  1742 D CameraHal: gCameraHalLogLevel: 0
+12-08 08:03:04.127   331  1742 D CameraHal: CameraHal(136): it is a isp  camera
+12-08 08:03:04.128   331  1742 D mfdenoise: ---------- MutliFrameDenoise-4.5 ----------
+12-08 08:03:04.128   331  1742 D CameraHal: Calling process is: com.DeviceTest
+12-08 08:03:04.130   331  1742 D CameraHal: Calling process is: com.DeviceTest
+12-08 08:03:04.131   331  1742 D CameraHal: Calling process is: com.DeviceTest
+12-08 08:03:04.148   331  1742 E CameraHal: disconnectCamera(1941): getFocusLimits failed!
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin: CameraHal Version Check:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:     CamSys_Head.h version:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:        kernel: (0x) v0.d.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:        libisp_siliconimage_isp.so: (0x) v0.d.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:     LibIsp version:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:        local: (0x) v1.47.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:        camera.rk30board.so: (0x) v1.47.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:     Sensor ISI version:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:         libisp_isi_drv_XXX: (0x) v0.d.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:         libisp_siliconimage_isp.so: (0x) v0.d.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:     Tunning XML version:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:         libisp_isi_drv_XXX: (22-May-2014_OUYANG_OV5648_FX288_v1.0)
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:         Calibdb: (01-02-2018_Rockchip-Gv0.2.0_OV5648_V30-F415B-BY0A1-1#_v0.2.0)
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:     sensor name OV5648:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:        sensor drv version: (0x) v0.9.0
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal_Marvin:
+12-08 08:03:04.170   331  1742 D CameraHal: setupPreview(330): isp out put format is YUV420SP.
+12-08 08:03:04.170   331  1742 D CameraHal: setupPreview(342): Sensor output: 1296x972 --(0,0,1296,972)--> User request: 640x480
+12-08 08:03:04.181   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.342   331  1742 D GRALLOC-ROCKCHIP: enter, w : 3794688, h : 1, format : 0x4, usage : 0x60033.
+12-08 08:03:04.342   331  1742 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.342   331  1742 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x60033
+12-08 08:03:04.386   331  1742 D CameraHal: cam_mem_gralloc_ops_alloc(388): alloc graphic buffer sucess,mem 0xf0c860c0, vir_addr 0xf26c5000,fd 31
+12-08 08:03:04.386   331  1742 D CameraHal: cam_mem_gralloc_ops_iommu_map(429): mem 0xf0c860c0, fd 31
+12-08 08:03:04.398   331  1742 D GRALLOC-ROCKCHIP: enter, w : 3794688, h : 1, format : 0x4, usage : 0x60033.
+12-08 08:03:04.398   331  1742 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.398   331  1742 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x60033
+12-08 08:03:04.427   331  1742 D CameraHal: cam_mem_gralloc_ops_alloc(388): alloc graphic buffer sucess,mem 0xf0c86100, vir_addr 0xf1f88000,fd 33
+12-08 08:03:04.427   331  1742 D CameraHal: cam_mem_gralloc_ops_iommu_map(429): mem 0xf0c86100, fd 33
+12-08 08:03:04.439   331  1742 D GRALLOC-ROCKCHIP: enter, w : 3794688, h : 1, format : 0x4, usage : 0x60033.
+12-08 08:03:04.439   331  1742 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.439   331  1742 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x60033
+12-08 08:03:04.464   331  1742 D CameraHal: cam_mem_gralloc_ops_alloc(388): alloc graphic buffer sucess,mem 0xf0c86140, vir_addr 0xf184b000,fd 35
+12-08 08:03:04.465   331  1742 D CameraHal: cam_mem_gralloc_ops_iommu_map(429): mem 0xf0c86140, fd 35
+12-08 08:03:04.468   331  1742 D GRALLOC-ROCKCHIP: enter, w : 3794688, h : 1, format : 0x4, usage : 0x60033.
+12-08 08:03:04.468   331  1742 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.468   331  1742 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x60033
+12-08 08:03:04.483   331  1742 D CameraHal: cam_mem_gralloc_ops_alloc(388): alloc graphic buffer sucess,mem 0xf0c86180, vir_addr 0xf110e000,fd 37
+12-08 08:03:04.483   331  1742 D CameraHal: cam_mem_gralloc_ops_iommu_map(429): mem 0xf0c86180, fd 37
+12-08 08:03:04.507   331  1742 E CameraHal_Marvin: CAM_ENGINE_API: CamEngineStart (IsiGetColorIss failed -> RESULT=2)
+12-08 08:03:04.511   331  1742 D CameraHal: Calling process is: com.DeviceTest
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(985): add size aaaa
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1077): add size aaaa
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1380): Support Preview format: yuv420sp,yuv420p    yuv420sp(default)
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1382): Support Preview sizes: 176x144,320x240,352x288,640x480,720x480,800x600,1280x720,1920x1080,2592x1944,1296x972,960x540,2592x1944    2592x1944(default)    0x0(force)
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1383): Support Preview FPS range: (3000,30000),(15000,15000),(30000,30000)
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1384): Support Preview framerate: 10,15,20,30
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1385): Support Picture sizes: 2592x1944,2048x1536,1600x1200,1024x768,640x480,352x288,320x240,176x144,1280x720,1920x1080,1296x972    2592x1944(default)
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1386): Support Focus: fixed,auto,continuous-picture  Focus zone: 1
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1389): Support AWB: auto,incandescent,fluorescent,daylight,cloudy-daylight
+12-08 08:03:04.511   331  1742 D CameraHal: initDefaultParameters(1390): Support FOV test h(72.000000) v(72.000000)
+12-08 08:03:04.512   331  1742 D CameraHal: isNeedToRestartPreview(144): mPreviewFrame2AppW (2592x1944)
+12-08 08:03:04.512   331  1742 D CameraHal: isNeedToRestartPreview(145): mCamPreviewW (640x480)
+12-08 08:03:04.512   331  1742 D CameraHal: isNeedToRestartPreview(146): video width (2592x1944)
+12-08 08:03:04.514   331  1742 D CameraHal: enableSensor(214): orientation = 0xf3ded010 (Gravity sensor)
+12-08 08:03:04.515   602  1399 D SensorsHal: Couldn't open /dev/mma8452_daemon (No such file or directory)
+12-08 08:03:04.515   602  1399 E SensorService: Error activating sensor 0 (Operation not permitted)
+12-08 08:03:04.519   331  1742 D CameraHal: camera_get_camera_info(1444): camera_get_camera_info(1444): camera_0 facing(0), orientation(270)
+12-08 08:03:04.519  1929  1929 D CameraWithFlashTestActivity: surfaceCreated:camera!=null is:true,cameraId=0
+12-08 08:03:04.525   331  2048 D CameraHal: isNeedToRestartPreview(144): mPreviewFrame2AppW (2592x1944)
+12-08 08:03:04.525   331  2048 D CameraHal: isNeedToRestartPreview(145): mCamPreviewW (640x480)
+12-08 08:03:04.525   331  2048 D CameraHal: isNeedToRestartPreview(146): video width (2592x1944)
+12-08 08:03:04.526   331   903 D CameraHal: camera_get_camera_info(1444): camera_get_camera_info(1444): camera_0 facing(0), orientation(270)
+12-08 08:03:04.529   331  2048 D CameraHal: commandThread(1014): commandThread(1014):receive CMD_SET_PREVIEW_WINDOW
+12-08 08:03:04.529   331  2048 D CameraHal: commandThread(1030): commandThread(1030): CMD_SET_PREVIEW_WINDOW out
+12-08 08:03:04.529   331  2048 D CameraHal: commandThread(904): commandThread(904):receive CMD_PREVIEW_START
+12-08 08:03:04.531   331  2048 E CameraHal_Marvin: CAM_API_CAMENGINE: getPreferedSensorRes oyyf failed! best_res: 0xffffffff max_res: 0x1ea20798  near_fps_res: 0x1ea20798
+12-08 08:03:04.532   331  2048 D CameraHal: stop(2016): m_camDevice->stopPreview success!
+12-08 08:03:04.533   331  2048 E CameraHal_Marvin: OV5648:  STREAM OFF ++++++++++++++
+12-08 08:03:04.538   240   703 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x1, usage : 0xb00.
+12-08 08:03:04.546  1929  1946 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x1, usage : 0xb00.
+12-08 08:03:04.547   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.552   240   248 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x1, usage : 0xb00.
+12-08 08:03:04.559  1929  1946 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x1, usage : 0xb00.
+12-08 08:03:04.568   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.580   331  2048 D CameraHal: setupPreview(330): isp out put format is YUV420SP.
+12-08 08:03:04.581   331  2048 D CameraHal: setupPreview(342): Sensor output: 2592x1944 --(0,0,2592,1944)--> User request: 2592x1944
+12-08 08:03:04.582   331  2044 E CameraHal_Marvin: CAM-ENGINE: CamEngineReStartEventCbCamerIcDrv: >>>>>1.000000,1.000000<<<<<<
+12-08 08:03:04.583   331  2048 D CameraHal: start(1971): m_camDevice->startPreview success
+12-08 08:03:04.584   331  2038 D CameraHal: displayThread(624): displayThread(624): receive CMD_DISPLAY_START
+12-08 08:03:04.584   331  2038 D CameraHal: cameraDisplayBufferDestory(417): cameraDisplayBufferDestory(417): mANativeWindow is NULL, destory is ignore
+12-08 08:03:04.586   240   703 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.586   240   703 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.586   240   703 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.598   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.618   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:04.619   331  2038 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.619   331  2038 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.619   331  2038 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.621   240   278 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.621   240   278 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.621   240   278 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.649   331  2038 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.650   331  2038 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.650   331  2038 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.651   240   248 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.651   240   248 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.651   240   248 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.678   331  2038 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.679   331  2038 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.679   331  2038 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.679   240   703 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.680   240   703 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.680   240   703 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.703   331  2038 D GRALLOC-ROCKCHIP: enter, w : 2592, h : 1944, format : 0x15, usage : 0xb33.
+12-08 08:03:04.703   331  2038 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:04.703   331  2038 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0xb33
+12-08 08:03:04.712   331  2048 D CameraHal: commandThread(982): commandThread(982): CMD_PREVIEW_START out
+12-08 08:03:04.713   331  2052 E CameraHal_Marvin: CAMERIC-MI-IRQ: CamerIcMiIrq: MP buffer skipped (reused),pDrvCtx->invalFrame === 0,miFrameNum == 1;numFramesToSkip == 2
+12-08 08:03:04.780   331  2052 E CameraHal_Marvin: CAMERIC-MI-IRQ: CamerIcMiIrq: MP buffer skipped (reused),pDrvCtx->invalFrame === 0,miFrameNum == 2;numFramesToSkip == 1
+12-08 08:03:04.847   331  2051 D CameraHal_Marvin: ECM:  AfpsCurrResolution(0x1ea20798  2592x1944@15fps) -> (idx:1  0xea20798  2592x1944@7fps)
+12-08 08:03:04.850   331  2045 E CameraHal_Marvin: OV5648: Sensor_SetupOutputWindowInternal: ------ISI_RES_2592_1944P7-----
+12-08 08:03:05.182   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:05.245   331  2046 D CameraHal: debugShowFPS(622): Camera 3072 Frames, 2.336 FPS
+12-08 08:03:06.183   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:06.735   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:06.751   240   264 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x15, usage : 0x33.
+12-08 08:03:06.751   240   264 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:06.751   240   264 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x33
+12-08 08:03:06.866   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:06.877   240   264 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x15, usage : 0x33.
+12-08 08:03:06.877   240   264 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:06.877   240   264 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x33
+12-08 08:03:06.999   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.009   240   264 D GRALLOC-ROCKCHIP: enter, w : 480, h : 800, format : 0x15, usage : 0x33.
+12-08 08:03:07.010   240   264 D GRALLOC-ROCKCHIP: [File] : hardware/rockchip/libgralloc/gralloc_drm_rockchip.c; [Line] : 1315; [Func] : drm_gem_rockchip_alloc;
+12-08 08:03:07.010   240   264 D GRALLOC-ROCKCHIP: to ask for cachable buffer for CPU read, usage : 0x33
+12-08 08:03:07.131   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.181   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.265   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.398   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.532   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.664   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.798   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:07.910   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:07.931   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.064   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.309   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:08.332   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.464   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.598   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.705   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:08.731   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.864   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:08.998   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.104   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:09.132   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.265   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.398   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.502   331  2046 D CameraHal: debugShowFPS(622): Camera 3104 Frames, 7.517 FPS
+12-08 08:03:09.506   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:09.532   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.665   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.798   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:09.901   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:09.931   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.064   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.301   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:10.331   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.465   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.598   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.700   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:10.731   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.865   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:10.998   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.098   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:11.131   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.199   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.248   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.398   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.498   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:11.515   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.648   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.782   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.897   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:11.915   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:11.971  1438  1450 I art     : Background sticky concurrent mark sweep GC freed 90(26KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 11MB/11MB, paused 9.561ms total 16.515ms
+12-08 08:03:12.048   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.181   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.296   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:12.315   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.448   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.582   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.698   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:12.715   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.848   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:12.982   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.094   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:13.114   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.248   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.382   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.493   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:13.515   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.648   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.759   331  2046 D CameraHal: debugShowFPS(622): Camera 3136 Frames, 7.518 FPS
+12-08 08:03:13.782   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:13.894   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:13.915   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.049   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.182   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.291   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:14.315   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.448   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.582   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.691   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:14.715   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.849   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:14.982   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.090   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:15.116   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.198   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.248   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.382   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.489   331  2051 E CameraHal_Marvin: AWB: AWB (message code 04): fLikeHoodSum near zero
+12-08 08:03:15.516   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.649   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093
+12-08 08:03:15.781   240   240 E hwcomposer-drm: Failed to get connector for display 2 line=1093

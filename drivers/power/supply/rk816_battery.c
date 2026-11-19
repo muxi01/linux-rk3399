@@ -48,7 +48,7 @@ module_param_named(dbg_level, dbg_enable, int, 0644);
 		} \
 	} while (0)
 
-#define BAT_INFO(fmt, args...) pr_info("rk816-bat: "fmt, ##args)
+#define BAT_INFO(fmt, args...) // pr_info("rk816-bat: "fmt, ##args)
 
 /* default param */
 #define DEFAULT_BAT_RES			135

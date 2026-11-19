@@ -1439,7 +1439,7 @@ static int ov5648_probe(struct i2c_client *client,
 				  "check following information:\n"
 				  "Power/PowerDown/Reset/Mclk/I2cBus !!\n",
 				  __func__, __LINE__);
-		goto err_power_off;
+		goto err_free_handler;
 	}
 
 #ifdef CONFIG_VIDEO_V4L2_SUBDEV_API

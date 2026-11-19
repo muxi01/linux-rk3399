@@ -9,7 +9,6 @@
 
 #define BLUETOOTH_ON  1
 #define GPU_STRATEGY  0 /*1:Panfrost GPU  0:Midgard GPU*/
-#define CAMERA_ONLINE 0
 #define BAT_ALWAYS_CHARGE 1
 / {
 	model = "Sogo Translation Bao";
@@ -565,61 +564,63 @@
 		spk-con-gpio = <&gpio4 RK_PD4 GPIO_ACTIVE_HIGH>;
 	};
 
-#if CAMERA_ONLINE
-	vm149c: vm149c@0c {
-		compatible = "silicon touch,vm149c";
+	ov5648: ov5648@36 {
 		status = "okay";
-		reg = <0x0c>;
-		rockchip,camera-module-index = <0>;
-		rockchip,camera-module-facing = "back";
-	};
-#endif 
-
-#if CAMERA_ONLINE
-	ov8858: ov8858@36 {
-		status = "okay";
-		compatible = "ovti,ov8858";
+		compatible = "ovti,ov5648";
 		reg = <0x36>;
-#else 
-	ov8858: ov8858@35 {
-		status = "okay";
-		compatible = "ovti,ov8858";
-		reg = <0x35>;
-#endif 
 		clocks = <&cru SCLK_CIF_OUT>;
 		clock-names = "xvclk";
-		pinctrl-0 = <&cif_clkout>,<&camera_pwr>,<&camera_rst>,<&camera_pdn>;
-		
+		pinctrl-names = "rockchip,camera_default";
+		pinctrl-0 = <&cif_clkout>, <&camera_pwr>, <&camera_rst>, <&camera_pdn>;
+
 		avdd-supply = <&vcc1v8_dvp>;
-		rockchip,camera-module-debug-freq = <1>;
-		rockchip,camera-module-index = <1>;
-		rockchip,camera-module-facing = "front";
-		rockchip,camera-module-name = "JSD3425-C1";
-		rockchip,camera-module-lens-name = "JSD3425-C1";
+		dovdd-supply = <&vcc1v8_dvp>;
+		dvdd-supply = <&vcc1v8_dvp>;
+
+		rockchip,camera-module-index = <0>;
+		rockchip,camera-module-facing = "back";
+		rockchip,camera-module-name = "CHT-842B-MD";
+		rockchip,camera-module-lens-name = "CHT-842B-MD";
 
 		power-gpios = <&gpio1 RK_PA2 GPIO_ACTIVE_HIGH>;
+		reset-gpios = <&gpio2 RK_PD3 GPIO_ACTIVE_LOW>;
 		pwdn-gpios = <&gpio2 RK_PD4 GPIO_ACTIVE_HIGH>;
-		reset-gpios = <&gpio2 RK_PD3 GPIO_ACTIVE_HIGH>;
-		pinctrl-names = "rockchip,camera_default";
-		
-#if CAMERA_ONLINE
-		/* reset-gpios = <>; */
-		/*	avdd-supply = <>; */
-		/*	dovdd-supply = <>; */
-		/*	dvdd-supply = <>; */
-		reset-gpios = <&gpio2 10 GPIO_ACTIVE_HIGH>;
-		pwdn-gpios = <&gpio4 29 GPIO_ACTIVE_HIGH>;
-		pinctrl-names = "rockchip,camera_default";
+
 		port {
-			ucam_out1: endpoint {
-				//remote-endpoint = <&mipi_in_ucam0>;
-				remote-endpoint = <&mipi_in_ucam1>;
+			ucam_out: endpoint {
+				remote-endpoint = <&mipi_in_ucam>;
 				data-lanes = <1 2>;
 			};
 		};
-#endif 
 	};
 
+};
+
+&isp0 {
+	status = "okay";
+
+	ports {
+		port@0 {
+			reg = <0>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			mipi_in_ucam: endpoint@0 {
+				reg = <0>;
+				remote-endpoint = <&ucam_out>;
+				data-lanes = <1 2>;
+			};
+		};
+	};
+};
+
+&isp0_mmu {
+	status = "okay";
+};
+
+&mipi_dphy_rx0 {
+	compatible = "rockchip,rk3399-mipi-dphy-rx0";
+	status = "okay";
 };
 
 &i2c4 {
@@ -648,6 +649,11 @@
 
 		touchscreen-size-x = <480>;
 		touchscreen-size-y = <800>;
+	};
+
+	sensor@10 {
+		compatible = "capella,cm3232";
+		status = "okay";
 	};
 };
 
@@ -922,7 +928,7 @@
 	maximum-speed = "high-speed";
 	phys = <&u2phy0_otg>;
     phy-names = "usb2-phy";
-	dr_mode = "otg";
+	dr_mode = "peripheral";
 	usb-role-switch;
 };
 

@@ -1219,11 +1219,26 @@ static int rkisp1_s_fmt_vid_cap_mplane(struct file *file,
 	struct rkisp1_capture *cap = video_drvdata(file);
 	struct rkisp1_vdev_node *node =
 				rkisp1_vdev_to_node(&cap->vnode.vdev);
+	struct rkisp1_resizer *rsz = &cap->rkisp1->resizer_devs[cap->id];
+	struct v4l2_subdev_format sd_fmt = {
+		.which = V4L2_SUBDEV_FORMAT_ACTIVE,
+		.pad = RKISP1_RSZ_PAD_SRC,
+	};
 
 	if (vb2_is_busy(&node->buf_queue))
 		return -EBUSY;
 
 	rkisp1_set_fmt(cap, &f->fmt.pix_mp);
+
+	/*
+	 * Propagate the format to the resizer source pad, so that the media
+	 * pipeline link validation matches the capture format.
+	 */
+	sd_fmt.format.code = cap->pix.cfg->mbus;
+	sd_fmt.format.width = cap->pix.fmt.width;
+	sd_fmt.format.height = cap->pix.fmt.height;
+	sd_fmt.format.field = V4L2_FIELD_NONE;
+	v4l2_subdev_call(&rsz->sd, pad, set_fmt, NULL, &sd_fmt);
 
 	return 0;
 }
